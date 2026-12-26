@@ -1,14 +1,10 @@
-# Item Pickup & Inspection System — Unity Core Systems
+# Unity Item Pickup & Inspection
 
-[![Engine](https://img.shields.io/badge/Unity-2022.3%20%2F%20Unity%206-black?style=for-the-badge&logo=unity&logoColor=white)](https://unity.com/)
-[![Language](https://img.shields.io/badge/Language-C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)](https://docs.microsoft.com/en-us/dotnet/csharp/)
-[![Category](https://img.shields.io/badge/System-Item%20Inspection%20%26%20Interaction-blue?style=for-the-badge)](https://yessirdev.vercel.app)
+Reusable item interaction prototype for Unity.
 
-An interactive 3D item pickup, physics holding, and 360-degree inspection system designed for investigative puzzle and atmospheric horror games in Unity.
-
-📁 **[View on Portfolio](https://yessirdev.vercel.app)**
-
----
+- Physics-based pickup and holding
+- 360-degree object inspection
+- Throwing and socket placement
 
 ## 🔍 Features
 
@@ -25,5 +21,5 @@ An interactive 3D item pickup, physics holding, and 360-degree inspection system
 
 ## 👨‍💻 Author
 
-**Yassir ESSABAHY** — Solo Game Developer & Systems Programmer  
-* Portfolio: [yessirdev.vercel.app](https://yessirdev.vercel.app) | LinkedIn: [linkedin.com/in/yessir001](https://www.linkedin.com/in/yessir001/)
+**Yassir ESSABAHY** - Solo Game Developer & Systems Programmer  
+* Portfolio: [yassir-essabbahy.cv](https://yassir-essabbahy.cv) | LinkedIn: [linkedin.com/in/yessir001](https://www.linkedin.com/in/yessir001/)
